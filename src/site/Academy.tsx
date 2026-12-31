@@ -12,6 +12,16 @@ import {
 
 const formats = ["All programmes", "Project bootcamps", "Self-paced"] as const;
 
+function CourseTitle({ name }: { name: string }) {
+  const split = name.indexOf(": ");
+  if (split < 0) return <>{name}</>;
+  return (
+    <>
+      {name.slice(0, split + 1)} <em>{name.slice(split + 2)}</em>
+    </>
+  );
+}
+
 export function Academy() {
   const [format, setFormat] = useState<(typeof formats)[number]>(formats[0]);
   const visible = courses.filter(
@@ -74,7 +84,9 @@ export function Academy() {
               <img loading="lazy" alt="" src={course.img} />
               <div>
                 <Eyebrow>{course.category}</Eyebrow>
-                <h3>{course.name}</h3>
+                <h3>
+                  <CourseTitle name={course.name} />
+                </h3>
                 <p>
                   {course.hours} hours ·{" "}
                   {course.weeks ? `${course.weeks} weeks` : "Bootcamp"}
@@ -115,7 +127,7 @@ export function Course({ id }: { id: string }) {
             <PageLink id="academy">Academy</PageLink> / {course.category}
           </>
         }
-        title={course.name}
+        title={<CourseTitle name={course.name} />}
         description={course.desc}
         actions={
           <>
