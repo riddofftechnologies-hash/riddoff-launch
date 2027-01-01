@@ -3,6 +3,7 @@ import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { Academy } from "../site/Academy";
+import { Projects } from "../site/Portfolio";
 import { ModulePage, Product, Products } from "../site/Products";
 import { pageAt, pages } from "../site/routes";
 import { ServicesList } from "../site/shared";
@@ -45,6 +46,28 @@ describe("Portfolio navigation", () => {
     ]);
     expect(screen.queryByRole("toolbar")).not.toBeInTheDocument();
     expect(container.querySelector("iframe, [data-mode]")).toBeNull();
+  });
+
+  it("uses the complete ICE wordmark once without a second text label", () => {
+    const { container } = show(<Product id="ice" />);
+    const badge = container.querySelector(".lock.ice")!;
+    expect(badge.textContent).toBe("");
+    expect(badge.querySelector("img")).toHaveAttribute("alt", "ICE");
+    expect(badge.querySelector("img")).toHaveAttribute("src", "/brand/ice.svg");
+  });
+
+  it("lists only the four portfolio projects in Work and the site directory", () => {
+    show(<Projects />);
+    const grid = within(
+      screen.getByRole("region", { name: "Project studies" }),
+    );
+    const paths = ["/work/chaiqr", "/work/etrp", "/work/4u", "/work/tower"];
+    expect(
+      grid.getAllByRole("link").map((link) => link.getAttribute("href")),
+    ).toEqual(paths);
+    expect(
+      pages.filter((p) => p.group === "Projects").map((p) => p.path),
+    ).toEqual(paths);
   });
 
   it("offers one matching destination for each service, including software implementation", () => {

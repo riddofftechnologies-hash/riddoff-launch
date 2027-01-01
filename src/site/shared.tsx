@@ -73,20 +73,20 @@ export function Wordmark() {
     </Link>
   );
 }
+// These files contain the complete wordmark, including the product name.
+const wordmarks: Record<string, string> = {
+  rabos: "rabos-original.webp",
+  ice: "ice.svg",
+  mvbyond: "mvbyond.webp",
+};
+
 export function Mark({ id }: { id: string }) {
   if (id === "tower") return null;
   const name = byId[id].name;
-  if (id === "mvbyond" || id === "rabos") {
+  if (wordmarks[id]) {
     return (
       <span className={"lock " + id}>
-        <img
-          src={
-            id === "rabos"
-              ? "/brand/rabos-original.webp"
-              : "/brand/mvbyond.webp"
-          }
-          alt={name}
-        />
+        <img src={"/brand/" + wordmarks[id]} alt={name} />
       </span>
     );
   }

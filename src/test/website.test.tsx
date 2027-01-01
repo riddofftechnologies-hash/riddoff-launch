@@ -32,7 +32,7 @@ afterEach(() => {
 
 describe("Website journeys", () => {
   it("has a single destination for each catalogue entry and topic", () => {
-    expect(pages.length).toBe(59);
+    expect(pages.length).toBe(58);
     expect(new Set(pages.map((p) => p.id)).size).toBe(pages.length);
     expect(new Set(pages.map((p) => p.path)).size).toBe(pages.length);
     expect(byId.mvbyond.path).toBe("/products/mvbyond");

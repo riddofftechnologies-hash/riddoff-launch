@@ -1,3 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-      <defs><linearGradient id="crest-a" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b896c"/><stop offset="1" stop-color="#064b49"/></linearGradient><linearGradient id="crest-b" x2="1" y2="1"><stop stop-color="#6edc8f"/><stop offset="1" stop-color="#07994d"/></linearGradient><linearGradient id="crest-c" x2="1" y2="1"><stop stop-color="#08745f"/><stop offset="1" stop-color="#00bfa3"/></linearGradient></defs>
-      <path fill="url(#crest-a)" d="M18 22 28 7Q32 1 38 6L57 35 46 49 32 28 25 19Z"/><path fill="url(#crest-b)" d="m6 43 13-21q5-8 12-2l4 6-18 29q-4 6-10 2T6 43Z"/><path fill="url(#crest-c)" d="M25 36q4-7 11-1l9 14 9-14q7 7 6 12l-6 9q-3 5-10 5h-5q-5 0-8-5L20 41Z"/><path fill="#00a88c" d="m46 49 9-16 6 10q3 6-2 12l-4 4q-4 4-9-1Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 579 264" role="img" aria-label="ICE">
+  <title>ICE</title>
+  <g fill="#0C0D20"><rect x="6" y="24" width="82" height="216" rx="6"/>
+  <path d="M391 24H567Q573 24 573 30V72Q573 78 567 78H456V103H554Q560 103 560 109V154Q560 160 554 160H456V186H567Q573 186 573 192V234Q573 240 567 240H391Q385 240 385 234V30Q385 24 391 24Z"/></g>
+  <defs>
+    <radialGradient id="ice-face" cx=".59" cy=".21" r=".81">
+      <stop stop-color="#F0D5FF"/><stop offset=".5" stop-color="#DBC0FF"/>
+      <stop offset=".81" stop-color="#C0A3F9"/><stop offset="1" stop-color="#9380E1"/>
+    </radialGradient>
+    <linearGradient id="ice-band" x1="0" y1="100%" x2="0" y2="0">
+      <stop stop-color="#958CCF"/><stop offset=".45" stop-color="#E5DFF8"/><stop offset="1" stop-color="#FFF5E8"/>
+    </linearGradient>
+    <radialGradient id="ice-pad" cx=".5" cy=".28" r=".76">
+      <stop stop-color="#FFF9EF"/><stop offset=".47" stop-color="#F9ECF3"/><stop offset=".83" stop-color="#CFCAE9"/><stop offset="1" stop-color="#9E96D3"/>
+    </radialGradient>
+  </defs>
+  <path fill="#0C0D20" d="M356 74C337 35 296 6 243 6C167 6 112 62 112 132C112 204 169 258 243 258C296 258 338 231 356 194Q359 188 352 185L307 162C291 186 271 194 243 194C210 194 181 168 181 132C181 97 209 70 243 70C269 70 292 82 307 104L352 83Q359 80 356 74Z"/>
+  <path d="M154 132C154 17 334 17 334 132" fill="none" stroke="url(#ice-band)" stroke-width="13"/>
+  <ellipse cx="243" cy="142" rx="76" ry="70" fill="url(#ice-face)"/>
+  <g fill="url(#ice-pad)" >
+    <rect x="132" y="111" width="42" height="65" rx="21"/>
+    <rect x="312" y="111" width="42" height="65" rx="21"/>
+  </g>
+  <g fill="#17132D">
+    <rect x="207" y="119" width="14" height="28" rx="7"/>
+    <rect x="267" y="119" width="14" height="28" rx="7"/>
+    <path d="M229 162Q244 175 259 162" fill="none" stroke="#17132D" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

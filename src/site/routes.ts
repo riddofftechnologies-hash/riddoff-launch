@@ -65,7 +65,7 @@ export const pages: SitePage[] = [
     "Projects",
     "/work",
     "Overview",
-    "Explore Riddoff project studies in admissions, café ordering, emergency coordination, experience gifting and property experiences.",
+    "Explore café ordering, an emergency coordination simulation and two concepts for experience gifting and virtual property tours.",
     "/art/chaiqr.webp",
   ),
   make(
@@ -157,7 +157,7 @@ export const pages: SitePage[] = [
     "/company/careers",
     "Company",
     "Introduce yourself to Riddoff for future engineering, product design and software implementation opportunities.",
-    "/art/studypro.webp",
+    "/art/studio.webp",
   ),
   make(
     "contact",
@@ -172,7 +172,7 @@ export const pages: SitePage[] = [
     "/academy",
     "Academy",
     "Choose from six practical AI bootcamps, six self-paced courses and the Applied AI masterclass.",
-    "/art/studypro.webp",
+    "/art/studio.webp",
   ),
   make(
     "masterclass",

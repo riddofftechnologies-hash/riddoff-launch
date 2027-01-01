@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
-import { products } from "./data";
+import { products, studies } from "./data";
 import {
   Eyebrow,
   Mark,
@@ -26,7 +26,7 @@ const reel = [
   ["mvbyond", "MVBYOND", "Find your next session."],
   ["club", "MVBYOND", "Run the club behind it."],
   ["chaiqr", "ChaiQR", "Order from your table."],
-  ["studypro", "StudyPro CRM", "Track every application."],
+  ["tower", "3D property concept", "Step inside a Dubai apartment."],
   ["lake", "Riddoff Technologies", "Let’s build together."],
 ] as const;
 
@@ -450,7 +450,7 @@ export function Home({ paused, onToggleMotion }: HomeProps) {
             to="work"
             action="All projects"
           />
-          <ProjectGrid ids={["chaiqr", "studypro", "etrp", "tower"]} />
+          <ProjectGrid ids={studies.slice(0, 4).map((study) => study.id)} />
         </div>
       </section>
       <section className="frame part expertise">

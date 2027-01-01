@@ -88,7 +88,7 @@ export function Projects() {
             Selected <em>work.</em>
           </>
         }
-        description="Explore the design decisions behind an admissions system, a café menu and a simulated emergency handover, alongside two early concepts."
+        description="Follow a café order, explore a simulated emergency handover or see how we designed concepts for gifting and property tours."
       />
       <section className="frame part" aria-label="Project studies">
         <ProjectGrid ids={studies.map((s) => s.id)} />
@@ -315,7 +315,7 @@ export function Jobs() {
           </>
         }
         description="Interested in engineering, product design or implementation? Introduce yourself with a project, your role and a decision you would make differently today."
-        photo="studypro"
+        photo="studio"
         actions={
           <>
             <ContactLink id="jobs">Introduce yourself</ContactLink>

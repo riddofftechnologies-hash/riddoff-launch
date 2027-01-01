@@ -406,16 +406,16 @@ export const services = [
   {
     id: "software",
     name: "Web & mobile development",
-    art: "studypro",
+    art: "chaiqr",
     line: "Build around a real task.",
     desc: "We design and build web platforms and mobile apps for staff, customers and the people who support them.",
     challenge:
-      "Applicants keep calling the admissions desk to check which documents are missing.",
+      "Café guests order from their phones, but the kitchen needs to know which table placed each order.",
     deliverable:
-      "A shared application record, document checklist and staff workspace.",
+      "A mobile menu and a kitchen queue that share the order number, table and preparation status.",
     validation:
-      "Test a complete application with a counsellor and a prospective student.",
-    related: "studypro",
+      "Place orders from two tables and verify each guest sees the correct status as the kitchen prepares their order.",
+    related: "chaiqr",
   },
   {
     id: "erp",
@@ -476,30 +476,6 @@ export const services = [
 ];
 
 export const studies = [
-  {
-    id: "studypro",
-    name: "StudyPro CRM",
-    category: "Education admissions",
-    line: "What’s holding up this application?",
-    desc: "Follow a university application from the first enquiry to a missing transcript, then see how a counsellor plans the next call.",
-    challenge:
-      "An admissions team can see that a student has applied. The harder question is why the application has stalled. A transcript request sits in a chat while the follow-up date lives in a different spreadsheet.",
-    approach:
-      "Start with the admissions board and open the student record in context. A document checklist makes the missing transcript visible. The counsellor can then plan a call around one precise request and record who will follow up.",
-    steps: [
-      ["Enquiry", "Open a new enquiry for the September intake.", "September"],
-      [
-        "Documents",
-        "Check the file and flag the missing transcript.",
-        "1 missing",
-      ],
-      [
-        "Follow-up",
-        "Plan a call to explain which document to send.",
-        "Tue · 10 am",
-      ],
-    ],
-  },
   {
     id: "chaiqr",
     name: "ChaiQR",
@@ -646,12 +622,12 @@ export const sectors = [
   {
     id: "education",
     name: "Education",
-    art: "studypro",
-    line: "What is holding up the application?",
+    art: "studio",
+    line: "Which course fits the learner?",
     challenge:
-      "An admissions counsellor receives documents through multiple channels while students wait for an update.",
-    desc: "Put the applicant, checklist and next conversation together in a single review.",
-    related: ["studypro", "crm", "software"],
+      "Learners need to know what they will build, how much time to set aside and whether they can study at their own pace.",
+    desc: "Compare a project bootcamp with a self-paced course, review the syllabus and ask about the next intake.",
+    related: ["academy", "masterclass", "software"],
   },
   {
     id: "hospitality",

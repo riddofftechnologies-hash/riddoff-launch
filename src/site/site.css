@@ -673,6 +673,10 @@ a:hover .poster > img {
   height: 34px;
   object-fit: contain;
 }
+.lock.ice > img {
+  width: 85px;
+  height: 38px;
+}
 .poster .lock {
   position: absolute;
   bottom: 22px;
@@ -2156,7 +2160,7 @@ body.modal {
 
 .steps button b,
 .modulelink b,
-.lock:not(.mvbyond, .rabos) {
+.lock:not(.mvbyond, .rabos, .ice) {
   font-family: var(--headline);
   letter-spacing: -0.025em;
   font-weight: 460;
@@ -2165,7 +2169,7 @@ body.modal {
 .modulelink b {
   font-size: clamp(17px, 1.55vw, 29px);
 }
-.lock:not(.mvbyond, .rabos) {
+.lock:not(.mvbyond, .rabos, .ice) {
   font-size: clamp(13px, 1.2vw, 20px);
   font-weight: 600;
 }
