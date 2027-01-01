@@ -1,8 +1,17 @@
 {
-  "rewrites": [
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+      "source": "/rabos",
+      "destination": "/products/riddoff-erp",
+      "permanent": true
+    },
+    {
+      "source": "/control",
+      "destination": "/products/riddoff-control",
+      "permanent": true
+    },
+    { "source": "/careers", "destination": "/academy", "permanent": true }
   ]
 }

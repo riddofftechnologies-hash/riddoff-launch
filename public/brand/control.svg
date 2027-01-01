@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="193.8 164.3 400 400" role="img" aria-label="Riddoff Control symbol">
+<title>Riddoff Control symbol</title>
+<defs>
+<linearGradient id="rc-arm" gradientUnits="userSpaceOnUse" x1="399" y1="207" x2="559" y2="296">
+<stop stop-color="#002f2b"/><stop offset=".3" stop-color="#005344"/><stop offset=".66" stop-color="#027558"/><stop offset="1" stop-color="#019665"/>
+</linearGradient>
+<linearGradient id="rc-lower" gradientUnits="userSpaceOnUse" x1="400" y1="533" x2="545" y2="423">
+<stop stop-color="#00352d"/><stop offset=".45" stop-color="#01624b"/><stop offset="1" stop-color="#009a69"/>
+</linearGradient>
+<linearGradient id="rc-bend" gradientUnits="userSpaceOnUse" x1="230" y1="436" x2="402" y2="147">
+<stop stop-color="#002921"/><stop offset=".17" stop-color="#003d33"/><stop offset=".45" stop-color="#01644d"/><stop offset=".71" stop-color="#028a62"/><stop offset=".94" stop-color="#01bb7d"/><stop offset="1" stop-color="#00d48a"/>
+</linearGradient>
+<linearGradient id="rc-ribbon" gradientUnits="userSpaceOnUse" x1="394" y1="362" x2="274" y2="521">
+<stop stop-color="#007959"/><stop offset=".26" stop-color="#009d70"/><stop offset=".62" stop-color="#01bf81"/><stop offset=".87" stop-color="#10d272"/><stop offset="1" stop-color="#2ce763"/>
+</linearGradient>
+<linearGradient id="rc-fold" gradientUnits="userSpaceOnUse" x1="258" y1="434" x2="491" y2="548">
+<stop stop-color="#00bf7a" stop-opacity="0"/><stop offset=".55" stop-color="#00b67c" stop-opacity=".18"/><stop offset=".85" stop-color="#00bb84" stop-opacity=".96"/><stop offset="1" stop-color="#00ce82"/>
+</linearGradient>
+<linearGradient id="rc-glint" gradientUnits="userSpaceOnUse" x1="384" y1="256" x2="415" y2="216">
+<stop stop-color="#00d587" stop-opacity=".08"/><stop offset="1" stop-color="#00f58c"/>
+</linearGradient>
+</defs>
+<path fill="url(#rc-bend)" d="M578 252.5 498.4 309.3C464.6 273.1 412.2 258.2 361.3 278.9L317 327.6C305 347 306.3 378.7 321.8 398.6L366.7 451.1C410.6 468.3 462.4 456.2 498.9 418.1L578 468.8C555.1 495 529.4 516.4 508.8 530.1C487.8 544.1 464.1 550.9 437.8 550.9H399.7C291.2 550.9 209.6 469.1 209.6 366.7C209.6 262.4 296.9 177.7 402.1 177.7H453.3C482 177.7 501.7 186.2 521.5 201.4C543.1 218.1 562.2 233.5 578 252.5Z"/>
+<path fill="url(#rc-arm)" d="M361.3 278.9 414.1 220.3C442.6 188.5 481.9 175.1 518.1 198.9L521.5 201.4C543.1 218.1 562.2 233.5 578 252.5L498.4 309.3C464.6 273.1 412.2 258.2 361.3 278.9Z"/>
+<path fill="url(#rc-glint)" opacity=".62" d="M361.3 278.9 413 218.6C442.2 184.4 482 174.8 518.1 198.9C481.9 175.1 442.6 188.5 414.1 220.3Z"/>
+<path fill="url(#rc-lower)" d="M366.7 451.1C410.6 468.3 462.4 456.2 498.9 418.1L578 468.8C555.1 495 529.4 516.4 508.8 530.1C472 547 435 534 407 501Z"/>
+<path fill="url(#rc-ribbon)" d="M317 327.6C305 347 306.3 378.7 321.8 398.6L366.7 451.1L407.5 500.4C436.5 534.8 474 545.1 508.8 530.1C487.8 544.1 464.1 550.9 437.8 550.9H399.7C346.8 550.9 299.8 530.9 266.7 499.2C231.8 456.8 235.5 417 264.2 385.9Z"/>
+<path fill="url(#rc-fold)" d="M317 327.6C305 347 306.3 378.7 321.8 398.6L366.7 451.1L407.5 500.4C436.5 534.8 474 545.1 508.8 530.1C487.8 544.1 464.1 550.9 437.8 550.9H399.7C346.8 550.9 299.8 530.9 266.7 499.2C231.8 456.8 235.5 417 264.2 385.9Z"/>
+<path fill="#1def84" opacity=".68" d="M317 327.6L264.2 385.9C238.1 414.6 236.3 450.4 253.7 479.6C234.8 445.4 238.5 411.5 262.6 384.9Z"/>
+<path fill="#11e885" opacity=".6" d="M366.7 451.1 407.5 500.4C436.5 534.8 474 545.1 508.8 530.1C474.2 547.5 436 537.3 406.2 501.7Z"/>
+<g fill="#6dd929"><ellipse cx="413.4" cy="365.4" rx="49.8" ry="48.4"/></g>
+</svg>
